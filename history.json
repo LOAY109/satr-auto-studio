@@ -1,4 +1,16 @@
 {
-  "published_days": [],
-  "episodes": []
+  "published_days": [
+    1
+  ],
+  "episodes": [
+    {
+      "day": 1,
+      "formula": "The Replacement",
+      "hook": "أداة مجانية بدّلت 2000$",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-01T05:25:36.276174+00:00"
+    }
+  ]
 }
