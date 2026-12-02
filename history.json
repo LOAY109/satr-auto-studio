@@ -1,6 +1,7 @@
 {
   "published_days": [
-    1
+    1,
+    2
   ],
   "episodes": [
     {
@@ -11,6 +12,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-01T05:25:36.276174+00:00"
+    },
+    {
+      "day": 2,
+      "formula": "Nobody Tells You",
+      "hook": "90% يستخدمون AI غلط",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-02T12:53:36.034706+00:00"
     }
   ]
 }
