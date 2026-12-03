@@ -1,7 +1,8 @@
 {
   "published_days": [
     1,
-    2
+    2,
+    3
   ],
   "episodes": [
     {
@@ -21,6 +22,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-02T12:53:36.034706+00:00"
+    },
+    {
+      "day": 3,
+      "formula": "Cost Confession",
+      "hook": "بند واحد كلّف 18,000$",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-03T17:04:43.818961+00:00"
     }
   ]
 }
