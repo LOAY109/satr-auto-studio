@@ -2,7 +2,8 @@
   "published_days": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "episodes": [
     {
@@ -31,6 +32,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-03T17:04:43.818961+00:00"
+    },
+    {
+      "day": 4,
+      "formula": "Time Collapse",
+      "hook": "من 5 ساعات إلى 4 دقائق",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-04T22:19:46.873246+00:00"
     }
   ]
 }
