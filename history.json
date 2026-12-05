@@ -3,7 +3,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "episodes": [
     {
@@ -41,6 +42,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-04T22:19:46.873246+00:00"
+    },
+    {
+      "day": 5,
+      "formula": "The Statistic",
+      "hook": "68% وقت ضائع بالإيميل",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-05T22:11:18.101630+00:00"
     }
   ]
 }
