@@ -4,7 +4,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "episodes": [
     {
@@ -51,6 +52,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-05T22:11:18.101630+00:00"
+    },
+    {
+      "day": 6,
+      "formula": "Contrarian Flip",
+      "hook": "الأضخم مو دايم الأذكى",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-06T22:16:32.682405+00:00"
     }
   ]
 }
