@@ -6,7 +6,8 @@
     4,
     5,
     6,
-    7
+    7,
+    8
   ],
   "episodes": [
     {
@@ -71,6 +72,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-08T04:00:10.333171+00:00"
+    },
+    {
+      "day": 8,
+      "formula": "The Steal",
+      "hook": "اسرق هذا القالب الجاهز",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-09T01:09:59.863470+00:00"
     }
   ]
 }
