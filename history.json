@@ -7,7 +7,8 @@
     5,
     6,
     7,
-    8
+    8,
+    9
   ],
   "episodes": [
     {
@@ -81,6 +82,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-09T01:09:59.863470+00:00"
+    },
+    {
+      "day": 9,
+      "formula": "Before And After",
+      "hook": "قبل وبعد تغيير سطر واحد",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-10T05:29:12.783556+00:00"
     }
   ]
 }
