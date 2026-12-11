@@ -8,7 +8,8 @@
     6,
     7,
     8,
-    9
+    9,
+    10
   ],
   "episodes": [
     {
@@ -91,6 +92,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-10T05:29:12.783556+00:00"
+    },
+    {
+      "day": 10,
+      "formula": "Negative Command",
+      "hook": "لا تحط 30 هاشتاق!",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-11T07:29:19.652263+00:00"
     }
   ]
 }
