@@ -9,7 +9,8 @@
     7,
     8,
     9,
-    10
+    10,
+    11
   ],
   "episodes": [
     {
@@ -101,6 +102,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-11T07:29:19.652263+00:00"
+    },
+    {
+      "day": 11,
+      "formula": "Someone Else's Result",
+      "hook": "شخص واحد بنى شركة كاملة",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-12T07:26:17.482360+00:00"
     }
   ]
 }
