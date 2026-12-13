@@ -10,7 +10,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "episodes": [
     {
@@ -111,6 +112,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-12T07:26:17.482360+00:00"
+    },
+    {
+      "day": 12,
+      "formula": "Wrong Way Right Way",
+      "hook": "تلخّص ملفاتك بالطريقة الغلط",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-13T05:50:48.164412+00:00"
     }
   ]
 }
