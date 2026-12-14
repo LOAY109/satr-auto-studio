@@ -11,7 +11,8 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
   "episodes": [
     {
@@ -121,6 +122,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-13T05:50:48.164412+00:00"
+    },
+    {
+      "day": 13,
+      "formula": "Permission",
+      "hook": "ما تحتاج تظهر بوجهك",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-14T05:28:42.484073+00:00"
     }
   ]
 }
