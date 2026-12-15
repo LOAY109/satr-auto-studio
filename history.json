@@ -12,7 +12,8 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "episodes": [
     {
@@ -131,6 +132,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-14T05:28:42.484073+00:00"
+    },
+    {
+      "day": 14,
+      "formula": "The Receipt",
+      "hook": "نتيجة 14 يوم نشر يومي",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-15T11:51:42.724071+00:00"
     }
   ]
 }
