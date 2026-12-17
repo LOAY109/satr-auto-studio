@@ -15,7 +15,8 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "episodes": [
     {
@@ -161,6 +162,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-16T22:31:47.828532+00:00"
+    },
+    {
+      "day": 17,
+      "formula": "Time Collapse",
+      "hook": "خطة شهر في 15 دقيقة",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-17T19:33:33.457381+00:00"
     }
   ]
 }
