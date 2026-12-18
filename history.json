@@ -16,7 +16,8 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
   "episodes": [
     {
@@ -171,6 +172,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-17T19:33:33.457381+00:00"
+    },
+    {
+      "day": 18,
+      "formula": "Nobody Tells You",
+      "hook": "الصوت يفضحك في ثانيتين",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-18T19:27:51.796764+00:00"
     }
   ]
 }
