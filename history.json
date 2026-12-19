@@ -17,7 +17,8 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
   "episodes": [
     {
@@ -181,6 +182,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-18T19:27:51.796764+00:00"
+    },
+    {
+      "day": 19,
+      "formula": "The Replacement",
+      "hook": "أتمتة مجانية بدون سيرفر",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-19T19:03:35.558454+00:00"
     }
   ]
 }
