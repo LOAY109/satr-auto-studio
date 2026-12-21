@@ -19,7 +19,8 @@
     17,
     18,
     19,
-    20
+    20,
+    21
   ],
   "episodes": [
     {
@@ -201,6 +202,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-20T19:04:00.273257+00:00"
+    },
+    {
+      "day": 21,
+      "formula": "The Steal",
+      "hook": "معادلة الفيديو الناجح",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-21T22:23:52.501010+00:00"
     }
   ]
 }
