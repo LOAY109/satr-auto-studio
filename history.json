@@ -20,7 +20,8 @@
     18,
     19,
     20,
-    21
+    21,
+    22
   ],
   "episodes": [
     {
@@ -211,6 +212,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-21T22:23:52.501010+00:00"
+    },
+    {
+      "day": 22,
+      "formula": "Insider Leak",
+      "hook": "AI بدون إنترنت على جهازك",
+      "voice": "fish_audio:s2.1-pro-free",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-22T20:43:47.270975+00:00"
     }
   ]
 }
