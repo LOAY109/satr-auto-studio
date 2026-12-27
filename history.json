@@ -25,7 +25,8 @@
     23,
     24,
     25,
-    26
+    26,
+    27
   ],
   "episodes": [
     {
@@ -261,6 +262,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-26T19:19:24.421010+00:00"
+    },
+    {
+      "day": 27,
+      "formula": "Negative Command",
+      "hook": "لا تبدأ بـ السلام عليكم!",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-27T19:24:00.227489+00:00"
     }
   ]
 }
