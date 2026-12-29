@@ -26,7 +26,8 @@
     24,
     25,
     26,
-    27
+    27,
+    28
   ],
   "episodes": [
     {
@@ -271,6 +272,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-27T19:24:00.227489+00:00"
+    },
+    {
+      "day": 28,
+      "formula": "Head To Head",
+      "hook": "البساطة تهزم الزحمة",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-29T00:05:13.955481+00:00"
     }
   ]
 }
