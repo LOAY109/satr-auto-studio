@@ -28,7 +28,8 @@
     26,
     27,
     28,
-    29
+    29,
+    30
   ],
   "episodes": [
     {
@@ -291,6 +292,15 @@
       "youtube_url": null,
       "instagram_media_id": null,
       "published_at": "2026-12-29T21:43:52.732051+00:00"
+    },
+    {
+      "day": 30,
+      "formula": "The Receipt",
+      "hook": "خلاصة 30 يوم من سَطر",
+      "voice": "elevenlabs:eleven_v4",
+      "youtube_url": null,
+      "instagram_media_id": null,
+      "published_at": "2026-12-30T21:04:31.395478+00:00"
     }
   ]
 }
